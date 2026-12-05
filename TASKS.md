@@ -20,7 +20,7 @@ Plan (kullanıcı): 2026-12-06 10:00 pod/Loop geçişi → yeni Loop Perşembe 2
 - 👤 Dexcom Paylaş açık + takipçi
 - ✅ G7Saat.ipa iPhone'a kuruldu 2026-12-05 (ideviceinstaller, com.C8NYQF627W.g7saat 1.0.0; iki Loop yerinde). Açılmadı/denenmedi
 - ✅ Huawei hesap ID alındı (17 hane, Documents\Loop-Personal-secrets\huawei-account-id.txt; repo dışı). Health hesabı = aynı Huawei ID (kullanıcı ekran görüntüsüyle teyit 2026-12-05)
-- ✅ GT 4 eşleşmesi G7 Saat ile 2026-12-05 akşam (kullanıcı, pod geçişinden önce). UDID + farklı Geliştirici UDID alındı (AGC'ye ikisi de cihaz olarak eklenip aynı debug profile konacak) → Documents\Loop-Personal-secrets\gt4-udid.txt (repo dışı)
+- ✅ GT 4 eşleşmesi G7 Saat ile 2026-12-05 akşam (kullanıcı, pod geçişinden önce). UDID + farklı Geliştirici UDID alındı (AGC'ye ikisi de cihaz olarak eklenip aynı debug profile konacak). Sonra Huawei Health'e geri bağlandı ✅ (sıfırlanma yok) → Documents\Loop-Personal-secrets\gt4-udid.txt (repo dışı)
 - (eski not) Eşleşme adımları: Health Bluetooth geçici kapalı, Pair, UDID kopyala
 - ⏳ Huawei geliştirici hesabı (bireysel) başvurusu 2026-12-05 gönderildi, inceleme 1-2 iş günü
 - ⏳ AGC (Claude, tarayıcı): debug sertifika, cihaz, uygulama `com.c8nyqf627w.g7saat`, debug profil (CSR'ı Claude üretir)
