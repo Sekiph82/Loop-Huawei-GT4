@@ -6,6 +6,11 @@ Repo public: sağlık verisi, Nightscout URL/token, Dexcom hesabı, Huawei serti
 
 Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlendi · ⏳ bekliyor · 👤 kullanıcı · ⛔ yapılmayacak
 
+## Karar 2026-12-05
+- ⛔ Huawei'de LOOP uygulaması: kullanıcı vazgeçti (Faz B-D askıda)
+- 📄 G7 → GT 4 doğrudan bağlantı mümkün değil (G7 şifreli BLE, Direct to Watch yalnız Apple Watch; Lite JS'te harici BLE sensör API'si yok)
+- 📄 Kalan seçenekler: Faz A bildirim yansıtma (hemen) · sadece-CGM saat uygulaması (Dexcom Share → iPhone köprü → GT 4; aynı HuaSideload kurulum yolu ve riskleri)
+
 ## Faz 0 – Araştırma
 - 📄 Platform: GT 4 = Lite Wearable JS (FEASIBILITY.md)
 - 📄 Veri: IOB/COB/tahmin yalnız Nightscout'ta; saatten bolus resmi yok
