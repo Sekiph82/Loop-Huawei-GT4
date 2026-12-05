@@ -1,0 +1,11 @@
+*.p12
+*.cer
+*.p7b
+*.csr
+*.key
+.env
+secrets/
+build/
+.hvigor/
+oh_modules/
+local.properties
