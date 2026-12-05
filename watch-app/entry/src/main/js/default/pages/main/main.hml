@@ -1,0 +1,11 @@
+<div class="container" onclick="refresh">
+    <text class="age">{{ageText}}</text>
+    <div class="row">
+        <text class="value" style="color: {{color}};">{{value}}</text>
+        <text class="arrow" style="color: {{color}};">{{arrow}}</text>
+    </div>
+    <text class="delta">{{deltaText}}</text>
+    <canvas if="{{flip}}" ref="c1" class="graph"></canvas>
+    <canvas if="{{!flip}}" ref="c2" class="graph"></canvas>
+    <text class="status">{{status}}</text>
+</div>

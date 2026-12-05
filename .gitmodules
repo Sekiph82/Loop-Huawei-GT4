@@ -1,0 +1,3 @@
+[submodule "vendor/HuaSideload"]
+	path = vendor/HuaSideload
+	url = https://github.com/burak4arslan/huawei-watch-sideload-ios.git

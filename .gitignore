@@ -9,3 +9,7 @@ build/
 .hvigor/
 oh_modules/
 local.properties
+signing/
+*.bin
+*.ipa
+*.xcodeproj/
