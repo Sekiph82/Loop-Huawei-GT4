@@ -13,3 +13,4 @@ signing/
 *.bin
 *.ipa
 *.xcodeproj/
+out/

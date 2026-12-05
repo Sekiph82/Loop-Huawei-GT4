@@ -8,8 +8,20 @@ Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlend
 
 ## Karar 2026-12-05
 - ⛔ Huawei'de LOOP uygulaması: kullanıcı vazgeçti (Faz B-D askıda)
-- 📄 G7 → GT 4 doğrudan bağlantı mümkün değil (G7 şifreli BLE, Direct to Watch yalnız Apple Watch; Lite JS'te harici BLE sensör API'si yok)
-- 📄 Kalan seçenekler: Faz A bildirim yansıtma (hemen) · sadece-CGM saat uygulaması (Dexcom Share → iPhone köprü → GT 4; aynı HuaSideload kurulum yolu ve riskleri)
+- 📄 G7 → GT 4 doğrudan bağlantı mümkün değil (G7 şifreli BLE, Direct to Watch yalnız Apple Watch)
+- ▶️ Kullanıcı B seçeneğini seçti: **G7 Saat** (salt okunur Dexcom Share → iPhone köprü → GT 4). Ayrıntı: G7.md
+
+## G7 Saat (B seçeneği)
+- ✅ Kod: ios/DexcomShare.swift, ios/G7Feature.swift, watch-app/ (Türkçe), tests/main.swift
+- ⏳ CI: Loop-Personal `build_g7.yml` → test + XcodeGen + ad hoc imza + doğrulama
+- ⏳ Saat uygulaması derleme kontrolü (OpenHarmony SDK 1.75 GB, tools/ohos_setup.sh; WSL indirme izni bekliyor)
+- 👤 Dexcom Paylaş açık + takipçi
+- 👤 G7Saat.ipa kur (G7_Yukle.bat, EVET onayı)
+- 👤 ⚠️ Eşleşme: Huawei hesap ID doğrula, Health Bluetooth geçici kapalı, Pair, UDID kopyala
+- 👤 AGC: debug sertifika, cihaz, uygulama `com.c8nyqf627w.g7saat`, debug profil (CSR'ı Claude üretir)
+- ⏳ G7.bin derle/imzala → iPhone Dosyalar → Install
+- 👤 Dexcom girişi uygulamaya (Keychain)
+- ⏳ Gerçek cihaz doğrulaması: değer/yaş/ok/Türkçe karakter, Health ile birlikte çalışma, arka planda uyanma
 
 ## Faz 0 – Araştırma
 - 📄 Platform: GT 4 = Lite Wearable JS (FEASIBILITY.md)
