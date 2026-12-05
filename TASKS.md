@@ -13,7 +13,7 @@ Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlend
 
 ## G7 Saat (B seçeneği)
 - ✅ Kod: ios/DexcomShare.swift, ios/G7Feature.swift, watch-app/ (Türkçe), tests/main.swift
-- ⏳ CI: Loop-Personal `build_g7.yml` → test + XcodeGen + ad hoc imza + doğrulama
+- ✅ CI 2026-12-05 run 47550876379: self-check OK (mesaj 190 B), ad hoc imza, Team C8NYQF627W, iPhone 16 profilde, profil bitiş 2027-12-05, özellik binary'de var. Kurulmadı/çalıştırılmadı
 - ⏳ Saat uygulaması derleme kontrolü (OpenHarmony SDK 1.75 GB, tools/ohos_setup.sh; WSL indirme izni bekliyor)
 - 👤 Dexcom Paylaş açık + takipçi
 - 👤 G7Saat.ipa kur (G7_Yukle.bat, EVET onayı)
