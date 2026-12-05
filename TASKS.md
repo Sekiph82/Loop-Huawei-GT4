@@ -19,7 +19,8 @@ Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlend
 - 👤 Dexcom Paylaş açık + takipçi
 - 👤 G7Saat.ipa kur (G7_Yukle.bat, EVET onayı)
 - 👤 ⚠️ Eşleşme: Huawei hesap ID doğrula, Health Bluetooth geçici kapalı, Pair, UDID kopyala
-- 👤 AGC: debug sertifika, cihaz, uygulama `com.c8nyqf627w.g7saat`, debug profil (CSR'ı Claude üretir)
+- ⏳ Huawei geliştirici hesabı (bireysel) başvurusu 2026-12-05 gönderildi, inceleme 1-2 iş günü
+- ⏳ AGC (Claude, tarayıcı): debug sertifika, cihaz, uygulama `com.c8nyqf627w.g7saat`, debug profil (CSR'ı Claude üretir)
 - ⏳ G7.bin derle/imzala → iPhone Dosyalar → Install
 - 👤 Dexcom girişi uygulamaya (Keychain)
 - ⏳ Gerçek cihaz doğrulaması: değer/yaş/ok/Türkçe karakter, Health ile birlikte çalışma, arka planda uyanma
