@@ -18,7 +18,8 @@ Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlend
 - ✅ İmza anahtarı + CSR üretildi (signing/, git dışı; yedek: Documents\Loop-Personal-secrets\g7-signing)
 - 👤 Dexcom Paylaş açık + takipçi
 - ✅ G7Saat.ipa iPhone'a kuruldu 2026-12-05 (ideviceinstaller, com.C8NYQF627W.g7saat 1.0.0; iki Loop yerinde). Açılmadı/denenmedi
-- 👤 ⚠️ Eşleşme: Huawei hesap ID doğrula, Health Bluetooth geçici kapalı, Pair, UDID kopyala
+- ✅ Huawei hesap ID alındı (17 hane, Documents\Loop-Personal-secrets\huawei-account-id.txt; repo dışı). Health hesabı = aynı Huawei ID (kullanıcı ekran görüntüsüyle teyit 2026-12-05)
+- 👤 ⚠️ Eşleşme (pod geçişi oturduktan sonra): Health Bluetooth geçici kapalı, Pair, UDID kopyala
 - ⏳ Huawei geliştirici hesabı (bireysel) başvurusu 2026-12-05 gönderildi, inceleme 1-2 iş günü
 - ⏳ AGC (Claude, tarayıcı): debug sertifika, cihaz, uygulama `com.c8nyqf627w.g7saat`, debug profil (CSR'ı Claude üretir)
 - ⏳ G7.bin derle/imzala → iPhone Dosyalar → Install
