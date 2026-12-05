@@ -12,6 +12,7 @@ Durum: ✅ bitti (gerçek cihazda doğrulandı) · 📄 araştırmayla belirlend
 - ▶️ Kullanıcı B seçeneğini seçti: **G7 Saat** (salt okunur Dexcom Share → iPhone köprü → GT 4). Ayrıntı: G7.md
 
 ## G7 Saat (B seçeneği)
+Plan (kullanıcı): 2026-12-06 10:00 pod/Loop geçişi → yeni Loop Perşembe 2026-12-10 10:00'a kadar sorunsuzsa GT 4 eşleşmesi. G7 Saat Loop'tan bağımsız (yalnız Dexcom Share okur); bekleme sadece aynı anda tek değişiklik için.
 - ✅ Kod: ios/DexcomShare.swift, ios/G7Feature.swift, watch-app/ (Türkçe), tests/main.swift
 - ✅ CI 2026-12-05 run 47550876379: self-check OK (mesaj 190 B), ad hoc imza, Team C8NYQF627W, iPhone 16 profilde, profil bitiş 2027-12-05, özellik binary'de var. Kurulmadı/çalıştırılmadı
 - ✅ Saat uygulaması derlendi (imzasız, 2026-12-05): COMPILE RESULT:SUCCESS, dinamik renk stili derlendi, unsigned.bin 155 KB. Saatte çalıştırılmadı
